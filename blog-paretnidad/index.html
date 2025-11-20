@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Quinto Elemento - Blog de Paternidad</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@400;700&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">El Quinto Elemento</a>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#blog">Diario</a></li>
+                <li><a href="#qa">Preguntas</a></li>
+                <li><a href="#timeline">Hitos</a></li>
+                <li><a href="#" id="write-story-btn" style="font-weight: bold; color: var(--primary-color);">Escribir
+                        Historia</a></li>
+                <li><a href="#" id="open-register" class="btn"
+                        style="padding: 8px 16px; font-size: 0.9rem; margin-left: 1rem;">Registrarse</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section (Slideshow) -->
+    <header id="inicio" class="hero">
+        <div class="hero-slideshow">
+            <div class="slide active" style="background-image: url('assets/images/hero_fatherhood.png');"></div>
+            <div class="slide" style="background-image: url('assets/images/hero_mother.png');"></div>
+            <div class="slide" style="background-image: url('assets/images/hero_family.png');"></div>
+        </div>
+        <div class="container hero-content">
+            <h1>El Quinto Elemento</h1>
+            <p>Celebrando la fraternidad y el viaje de crecer juntos.</p>
+            <a href="#welcome" class="btn">Descubre Más</a>
+        </div>
+    </header>
+
+    <!-- Welcome Section -->
+    <section id="welcome" class="welcome">
+        <div class="container">
+            <h2 class="section-title">El Quinto Elemento</h2>
+            <p>
+                Este es un espacio dedicado a la magia de la paternidad y la hermandad.
+                Aquí compartimos consejos diarios, experiencias reales y celebramos cada pequeño paso en el camino de
+                criar hijos felices y unidos.
+                Únete a nuestra comunidad para aprender, compartir y crecer.
+            </p>
+        </div>
+    </section>
+
+    <!-- Featured Blog Section -->
+    <section class="featured-section">
+        <div class="container">
+            <h2 class="section-title">Blog del Día</h2>
+            <div class="featured-card">
+                <div class="featured-img"
+                    style="background-image: url('https://images.unsplash.com/photo-1511895426328-dc8714191300?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80')">
+                </div>
+                <div class="featured-content">
+                    <span class="featured-badge">Recomendado</span>
+                    <h3>La importancia del tiempo de calidad</h3>
+                    <p>No se trata de la cantidad de horas, sino de la conexión real que creamos en esos pequeños
+                        momentos. Descubre cómo 15 minutos pueden cambiar vuestro día.</p>
+                    <a href="#" class="btn" style="margin-top: 1rem; align-self: flex-start;">Leer Artículo</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="blog-section">
+        <div class="container">
+            <h2 class="section-title">Diario de Paternidad</h2>
+
+            <div class="search-bar-container">
+                <input type="text" class="search-bar" placeholder="Buscar historias...">
+            </div>
+
+            <div class="blog-grid" id="blog-grid">
+                <!-- Ad Placeholder (Sidebar/Grid) -->
+                <div class="ad-container ad-sidebar">
+                    <span>Google Ad Space (300x250)</span>
+                </div>
+
+                <!-- Blog Post 1 -->
+                <article class="blog-card">
+                    <div class="blog-img"
+                        style="background-image: url('https://images.unsplash.com/photo-1505377059067-e285a7bac49b?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60')">
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-date">20 Nov, 2025</span>
+                        <h3 class="blog-title">La llegada del hermanito</h3>
+                        <p>Cómo preparar al mayor para la llegada del nuevo miembro de la familia.</p>
+                    </div>
+                </article>
+
+                <!-- Blog Post 2 -->
+                <article class="blog-card">
+                    <div class="blog-img"
+                        style="background-image: url('https://images.unsplash.com/photo-1484820540004-1426a7121582?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60')">
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-date">19 Nov, 2025</span>
+                        <h3 class="blog-title">Juegos para días de lluvia</h3>
+                        <p>Ideas creativas para mantener a los niños entretenidos dentro de casa.</p>
+                    </div>
+                </article>
+
+                <!-- Blog Post 3 -->
+                <article class="blog-card">
+                    <div class="blog-img"
+                        style="background-image: url('https://images.unsplash.com/photo-1536640712-4d4c36ff0e4e?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60')">
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-date">18 Nov, 2025</span>
+                        <h3 class="blog-title">Nutrición divertida</h3>
+                        <p>Haciendo que las verduras sean las protagonistas del plato.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Q&A Section -->
+    <section id="qa" class="qa-section">
+        <div class="container">
+            <h2 class="section-title">Preguntas y Respuestas</h2>
+
+            <div class="accordion">
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        ¿Cómo manejo los celos entre hermanos?
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <p>Es normal que surjan celos. Lo importante es validar los sentimientos de ambos, dedicar
+                            tiempo exclusivo a cada uno y fomentar actividades cooperativas en lugar de competitivas.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        ¿A qué edad deberían empezar a dormir solos?
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <p>No hay una edad fija, depende de la madurez del niño. Generalmente entre los 2 y 3 años es un
+                            buen momento para hacer la transición de forma gradual.</p>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <div class="accordion-header">
+                        ¿Cómo puedo contribuir con mi propio blog?
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <p>¡Nos encantaría leerte! Envíanos tu historia a través del formulario de contacto o regístrate
+                            en nuestra plataforma de colaboradores.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline Section -->
+    <section id="timeline" class="timeline-section">
+        <div class="container">
+            <h2 class="section-title">Línea de Tiempo de Primeras Veces</h2>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Primeros Pasos</h3>
+                        <p>El momento mágico en que la exploración comenzó.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Primera Palabra</h3>
+                        <p>"Papá" - Un sonido que cambió nuestro mundo.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Primer Día de Escuela</h3>
+                        <p>Mochilas grandes y corazones valientes.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Primer Viaje Juntos</h3>
+                        <p>Descubriendo el mar por primera vez en familia.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <!-- Ad Placeholder (Footer) -->
+            <div class="ad-container">
+                <span>Google Ad Space (728x90)</span>
+            </div>
+            <p>&copy; 2025 El Quinto Elemento. Todos los derechos reservados.</p>
+            <div class="social-links" style="margin-top: 1rem;">
+                <i class="fab fa-instagram" style="margin: 0 10px; cursor: pointer;"></i>
+                <i class="fab fa-facebook" style="margin: 0 10px; cursor: pointer;"></i>
+                <i class="fab fa-twitter" style="margin: 0 10px; cursor: pointer;"></i>
+            </div>
+        </div>
+    </footer>
+
+    <div class="cookie-banner">
+        <div class="cookie-content">
+            <p>Utilizamos cookies para mejorar tu experiencia en nuestro blog. Al continuar navegando, aceptas nuestra
+                política de privacidad.</p>
+        </div>
+        <button id="accept-cookies" class="cookie-btn">Aceptar</button>
+    </div>
+
+    <!-- Registration Modal -->
+    <div id="register-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" id="close-register">&times;</span>
+            <h2 style="text-align: center; margin-bottom: 1.5rem; color: var(--primary-color);">Únete a la Familia</h2>
+            <form id="register-form">
+                <div class="form-group">
+                    <label for="name">Nombre Completo</label>
+                    <input type="text" id="name" placeholder="Tu nombre" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Correo Electrónico</label>
+                    <input type="email" id="email" placeholder="tu@email.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="password">Contraseña</label>
+                    <input type="password" id="password" placeholder="********" required>
+                </div>
+                <button type="submit" class="btn" style="width: 100%;">Registrarse</button>
+            </form>
+            <p style="text-align: center; margin-top: 1rem; font-size: 0.9rem;">
+                ¿Ya tienes cuenta? <a href="#" style="color: var(--primary-color); font-weight: bold;">Inicia Sesión</a>
+            </p>
+        </div>
+    </div>
+
+    <!-- Create Post Modal -->
+    <div id="create-post-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" id="close-create-post">&times;</span>
+            <h2 style="text-align: center; margin-bottom: 1.5rem; color: var(--primary-color);">Escribe tu Historia</h2>
+            <form id="create-post-form">
+                <div class="form-group">
+                    <label for="post-title">Título</label>
+                    <input type="text" id="post-title" placeholder="Un título inspirador..." required>
+                </div>
+                <div class="form-group">
+                    <label for="post-content">Tu Historia</label>
+                    <textarea id="post-content" rows="5" placeholder="Comparte tu experiencia..." required
+                        style="width: 100%; padding: 10px; border-radius: 5px; border: 1px solid #ddd;"></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="post-image">URL de la Imagen (Opcional)</label>
+                    <input type="url" id="post-image" placeholder="https://ejemplo.com/foto.jpg">
+                </div>
+                <button type="submit" class="btn" style="width: 100%;">Publicar Historia</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

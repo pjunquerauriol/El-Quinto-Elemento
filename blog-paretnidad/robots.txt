@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Sitemap location (actualiza con tu dominio real cuando lo tengas)
+# Sitemap: https://tu-dominio.com/sitemap.xml
